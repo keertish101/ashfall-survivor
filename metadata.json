@@ -1,0 +1,6 @@
+{
+  "name": "Ashfall Survivor: Keero & Annu",
+  "description": "A dark, shader-driven 3D open-world survival roguelite starring Keero and Annu with procedural PBR materials, triplanar wet-asphalt terrain, dynamic Blood Moon weather, and pooled O(n) spatial physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
