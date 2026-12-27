@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  --color-void: #08090c;
+  --color-obsidian: #111318;
+  --color-slate-surface: #181b22;
+  --color-hairline: rgba(214, 211, 209, 0.14);
+  --color-bone: #ece9e4;
+  --color-ash: #9a9690;
+  --color-ember: #d96b38;
+  --color-crimson: #c22e3d;
+  --color-charm: #e86ca8;
+  --color-steel: #6e87a1;
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-ui: 'Barlow Condensed', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: var(--color-void);
+    color: var(--color-bone);
+    font-family: var(--font-ui);
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-ui {
+  font-family: var(--font-ui);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom hairline range input for settings drawer */
+input[type='range'].ash-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(236, 233, 228, 0.14);
+  height: 3px;
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type='range'].ash-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--color-ember);
+  border: 1px solid #09090b;
+  cursor: pointer;
+}
+
+input[type='range'].ash-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--color-ember);
+  border: 1px solid #09090b;
+  cursor: pointer;
+}
+
+/* Subtle painted text outline for crisp legibility over WebGL canvas without blur */
+.hud-text-shadow {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92), 0 0 12px rgba(0, 0, 0, 0.65);
+}
+
+/* Custom thin scrollbar for power list */
+.ash-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.ash-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+.ash-scroll::-webkit-scrollbar-thumb {
+  background: rgba(236, 233, 228, 0.22);
+  border-radius: 2px;
+}
+.ash-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 107, 56, 0.55);
+}
